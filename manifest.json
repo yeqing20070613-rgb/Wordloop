@@ -1,0 +1,26 @@
+{
+  "name": "WordLoop 单词循环",
+  "short_name": "WordLoop",
+  "description": "面向大学英语四级（CET-4）的离线拼写、错词循环强化与艾宾浩斯间隔复习应用",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5F0",
+  "theme_color": "#5F7F6E",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
